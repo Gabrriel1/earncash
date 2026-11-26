@@ -1,107 +1,570 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#09091b">
-<title>Empfohlen – 10 $ Willkommensbonus</title>
+<title>EarnCash UP – 10 $ Willkommensbonus</title>
+
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(ellipse at top,#28172f,#09091b 55%,#060711);color:#fff;font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
-.page{width:100%;max-width:390px;margin:auto;padding:10px 12px 26px}
-.hero{padding:14px 12px 12px;background:linear-gradient(130deg,#1b152d,#0e102b 65%);border:1px solid #49304d;border-radius:19px;overflow:hidden}
-.badge{display:inline-block;border:1px solid #a33b52;border-radius:30px;padding:6px 12px;color:#ff6977;background:#341c33;font-size:10px;font-weight:900;margin-bottom:12px}
-.top{display:grid;grid-template-columns:minmax(0,1fr) 116px;align-items:center;gap:2px}
-.headline{margin:0;font-size:clamp(20px,5.8vw,23px);line-height:1.08;letter-spacing:-.65px;font-weight:900;overflow-wrap:normal}
+body{
+  margin:0;
+  background:radial-gradient(ellipse at top,#28172f,#09091b 55%,#060711);
+  color:#fff;
+  font-family:Arial,Helvetica,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.page{
+  width:100%;
+  max-width:390px;
+  margin:auto;
+  padding:10px 12px 26px;
+}
+.hero{
+  padding:14px 12px 12px;
+  background:linear-gradient(130deg,#1b152d,#0e102b 65%);
+  border:1px solid #49304d;
+  border-radius:19px;
+  overflow:hidden;
+}
+.badge{
+  display:inline-block;
+  border:1px solid #a33b52;
+  border-radius:30px;
+  padding:6px 12px;
+  color:#ff6977;
+  background:#341c33;
+  font-size:10px;
+  font-weight:900;
+  margin-bottom:12px;
+}
+.top{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 116px;
+  align-items:center;
+  gap:2px;
+}
+.headline{
+  margin:0;
+  font-size:clamp(20px,5.8vw,23px);
+  line-height:1.08;
+  letter-spacing:-.65px;
+  font-weight:900;
+  overflow-wrap:normal;
+}
 .red{color:#ff5055}
-.gift{width:116px;height:130px;position:relative;filter:drop-shadow(0 8px 14px #ff4e3038)}
-.boxbody{position:absolute;top:57px;left:11px;width:100px;height:68px;background:linear-gradient(105deg,#a81522,#ff4e40 40%,#9f0c20);border-radius:7px 7px 12px 12px;box-shadow:inset -9px -5px 12px #48031366}
-.boxlid{position:absolute;top:43px;left:6px;width:110px;height:25px;background:linear-gradient(#ff6c4b,#bc1628);border-radius:6px;z-index:2}
-.ribbon{position:absolute;top:43px;left:49px;width:22px;height:82px;background:linear-gradient(90deg,#a8610a,#ffe578 40%,#d48a0b);z-index:3}
-.bow{position:absolute;top:20px;left:39px;width:43px;height:32px;z-index:4}
-.bow:before,.bow:after{content:"";position:absolute;width:33px;height:23px;border:6px solid #ffc34a;border-radius:70% 30% 70% 30%;background:#ffdc62;box-shadow:0 3px 8px #0005}
+
+/* CSS GIFT */
+.gift{
+  width:116px;
+  height:130px;
+  position:relative;
+  filter:drop-shadow(0 8px 14px #ff4e3038);
+}
+.boxbody{
+  position:absolute;
+  top:57px;left:11px;
+  width:100px;height:68px;
+  background:linear-gradient(105deg,#a81522,#ff4e40 40%,#9f0c20);
+  border-radius:7px 7px 12px 12px;
+  box-shadow:inset -9px -5px 12px #48031366;
+}
+.boxlid{
+  position:absolute;
+  top:43px;left:6px;
+  width:110px;height:25px;
+  background:linear-gradient(#ff6c4b,#bc1628);
+  border-radius:6px;
+  z-index:2;
+}
+.ribbon{
+  position:absolute;
+  top:43px;left:49px;
+  width:22px;height:82px;
+  background:linear-gradient(90deg,#a8610a,#ffe578 40%,#d48a0b);
+  z-index:3;
+}
+.bow{
+  position:absolute;
+  top:20px;left:39px;
+  width:43px;height:32px;
+  z-index:4;
+}
+.bow:before,.bow:after{
+  content:"";
+  position:absolute;
+  width:33px;height:23px;
+  border:6px solid #ffc34a;
+  border-radius:70% 30% 70% 30%;
+  background:#ffdc62;
+  box-shadow:0 3px 8px #0005;
+}
 .bow:before{left:-18px;transform:rotate(28deg)}
 .bow:after{right:-18px;transform:rotate(62deg)}
-.bowcenter{position:absolute;top:30px;left:54px;width:15px;height:15px;background:linear-gradient(#fff49c,#ed9d15);border-radius:5px;z-index:5}
-.giftlabel{position:absolute;right:-6px;bottom:0;background:linear-gradient(135deg,#fff0aa,#ffb93d);color:#51240a;border:2px solid #fff0b3;border-radius:10px;padding:8px 5px;text-align:center;width:74px;transform:rotate(-10deg);box-shadow:0 6px 12px #0008;z-index:6;font-weight:900}
-.giftlabel b{display:block;font-size:25px;line-height:1}
-.giftlabel small{display:block;font-size:9px;line-height:1.1;margin-top:3px}
-.spark{position:absolute;width:3px;height:14px;background:#ffcf57;border-radius:5px;box-shadow:0 0 10px #ffc94c}
+.bowcenter{
+  position:absolute;
+  top:30px;left:54px;
+  width:15px;height:15px;
+  background:linear-gradient(#fff49c,#ed9d15);
+  border-radius:5px;
+  z-index:5;
+}
+.giftlabel{
+  position:absolute;
+  right:-6px;bottom:0;
+  background:linear-gradient(135deg,#fff0aa,#ffb93d);
+  color:#51240a;
+  border:2px solid #fff0b3;
+  border-radius:10px;
+  padding:8px 5px;
+  text-align:center;
+  width:74px;
+  transform:rotate(-10deg);
+  box-shadow:0 6px 12px #0008;
+  z-index:6;
+  font-weight:900;
+}
+.giftlabel b{
+  display:block;
+  font-size:25px;
+  line-height:1;
+}
+.giftlabel small{
+  display:block;
+  font-size:9px;
+  line-height:1.1;
+  margin-top:3px;
+}
+.spark{
+  position:absolute;
+  width:3px;height:14px;
+  background:#ffcf57;
+  border-radius:5px;
+  box-shadow:0 0 10px #ffc94c;
+}
 .spark.one{top:27px;left:3px;transform:rotate(-40deg)}
 .spark.two{top:18px;right:7px;transform:rotate(38deg)}
 .spark.three{bottom:19px;right:-6px;transform:rotate(65deg)}
-.desc{color:#b8c4e9;font-size:11px;line-height:1.5;margin:10px 0}
-.trust{color:#c5d1ff;font-size:10px;margin:10px 0 12px}
-.trust b{color:#fff}.check{color:#73b7ff;font-size:15px;margin-right:4px}
-.benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:13px}
-.benefit{min-width:0;text-align:center;padding:9px 3px;border:1px solid #343453;border-radius:11px;background:#1c1c38}
-.benefit .emoji{display:block;font-size:14px;margin-bottom:4px}.benefit strong{display:block;font-size:12px;margin-bottom:4px}
-.benefit small{display:block;color:#a9b6e7;font-size:8px;line-height:1.35}
-.cta{display:block;text-align:center;color:#fff;text-decoration:none;background:linear-gradient(180deg,#f45a47,#b92b20);border-radius:12px;padding:14px 7px;box-shadow:0 8px 20px #ee372f35;border:1px solid #f46b57}
-.cta strong{display:block;font-size:14px}.cta small{display:block;color:#ffe2db;font-size:9px;margin-top:4px}
-.note{text-align:center;color:#aeb7d4;font-size:9px;line-height:1.45;margin:11px 0}
-.payment{border:1px solid #74304c;border-radius:11px;padding:11px;background:#1a1327;color:#e7e1ee;font-size:10px;line-height:1.5}
-.payment b{color:#fff}.payment em{color:#ff6570;font-style:normal;font-weight:bold}
-.section-title{display:flex;align-items:center;justify-content:center;gap:9px;margin:19px 0 12px;text-align:center;color:#8b9ed7;font-size:10px;font-weight:900;letter-spacing:.7px}
-.section-title:before,.section-title:after{content:"";flex:1;max-width:30px;height:1px;background:#4c5484}
-.offer{display:flex;align-items:center;gap:10px;padding:10px;margin-bottom:9px;border:1px solid #56d94e;border-radius:13px;background:linear-gradient(110deg,#101827,#0b241b);box-shadow:0 0 12px #38e05a12;min-width:0}
-.game-icon{width:43px;height:43px;border-radius:9px;overflow:hidden;background:#242a45;flex-shrink:0;position:relative}
-.game-icon img{width:100%;height:100%;object-fit:cover;display:block}
-.game-icon .fallback{display:none;width:100%;height:100%;align-items:center;justify-content:center;font-size:8px;text-align:center;padding:3px;color:#fff;background:#303052}
-.game-icon.broken img{display:none}.game-icon.broken .fallback{display:flex}.game-info{flex:1;min-width:0}
-.game-name{font-size:12px;font-weight:900;white-space:nowrap}.hot{background:#ff8300;color:#fff;font-size:8px;border-radius:4px;padding:2px 4px;margin-left:3px}
-.game-desc{color:#9fb2e5;font-size:9px;margin-top:5px}.price{color:#5df47c;font-size:20px;font-weight:900;white-space:nowrap}.rating{color:#ffda44;font-size:9px;text-align:right}
-.steps{background:#17162f;border:1px solid #38294d;border-radius:14px;padding:8px}
-.step{display:flex;align-items:center;gap:10px;padding:9px;margin-bottom:7px;background:#1e1e3d;border:1px solid #30304f;border-radius:10px}.step:last-child{margin-bottom:0}
-.number{width:30px;height:30px;border-radius:9px;background:#39213a;color:#ff565e;display:grid;place-items:center;font-weight:900;flex-shrink:0}
-.step strong{display:block;font-size:11px}.step small{display:block;color:#a9b5e2;font-size:9px;margin-top:4px;line-height:1.4}
-.testimonial{background:#181730;border:1px solid #4c2c4b;border-radius:13px;padding:12px;margin-top:14px}.stars{color:#ffcf35;font-size:14px;letter-spacing:1px}.testimonial p{font-size:10px;line-height:1.5;margin:7px 0;color:#e6e5f5}.testimonial strong{font-size:10px}
-@media(max-width:350px){.page{padding-left:8px;padding-right:8px}.hero{padding-left:10px;padding-right:10px}.top{grid-template-columns:minmax(0,1fr) 100px}.headline{font-size:20px}.gift{transform:scale(.85);transform-origin:left center}.benefit strong{font-size:10px}.cta strong{font-size:12px}.game-name{font-size:11px}.price{font-size:18px}}
+
+.desc{
+  color:#b8c4e9;
+  font-size:11px;
+  line-height:1.5;
+  margin:10px 0;
+}
+.trust{
+  color:#c5d1ff;
+  font-size:10px;
+  margin:10px 0 12px;
+}
+.trust b{color:#fff}
+.check{color:#73b7ff;font-size:15px;margin-right:4px}
+
+.benefits{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:6px;
+  margin-bottom:13px;
+}
+.benefit{
+  min-width:0;
+  text-align:center;
+  padding:9px 3px;
+  border:1px solid #343453;
+  border-radius:11px;
+  background:#1c1c38;
+}
+.benefit .emoji{display:block;font-size:14px;margin-bottom:4px}
+.benefit strong{display:block;font-size:12px;margin-bottom:4px}
+.benefit small{
+  display:block;
+  color:#a9b6e7;
+  font-size:8px;
+  line-height:1.35;
+}
+
+.cta{
+  display:block;
+  text-align:center;
+  color:#fff;
+  text-decoration:none;
+  background:linear-gradient(180deg,#f45a47,#b92b20);
+  border-radius:12px;
+  padding:14px 7px;
+  box-shadow:0 8px 20px #ee372f35;
+  border:1px solid #f46b57;
+}
+.cta strong{display:block;font-size:14px}
+.cta small{
+  display:block;
+  color:#ffe2db;
+  font-size:9px;
+  margin-top:4px;
+}
+.note{
+  text-align:center;
+  color:#aeb7d4;
+  font-size:9px;
+  line-height:1.45;
+  margin:11px 0;
+}
+.payment{
+  border:1px solid #74304c;
+  border-radius:11px;
+  padding:11px;
+  background:#1a1327;
+  color:#e7e1ee;
+  font-size:10px;
+  line-height:1.5;
+}
+.payment b{color:#fff}
+.payment em{
+  color:#ff6570;
+  font-style:normal;
+  font-weight:bold;
+}
+
+.section-title{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  margin:19px 0 12px;
+  text-align:center;
+  color:#8b9ed7;
+  font-size:10px;
+  font-weight:900;
+  letter-spacing:.7px;
+}
+.section-title:before,
+.section-title:after{
+  content:"";
+  flex:1;
+  max-width:30px;
+  height:1px;
+  background:#4c5484;
+}
+
+.offer{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px;
+  margin-bottom:9px;
+  border:1px solid #56d94e;
+  border-radius:13px;
+  background:linear-gradient(110deg,#101827,#0b241b);
+  box-shadow:0 0 12px #38e05a12;
+  min-width:0;
+}
+.game-icon{
+  width:43px;
+  height:43px;
+  border-radius:9px;
+  overflow:hidden;
+  background:#242a45;
+  flex-shrink:0;
+  position:relative;
+}
+.game-icon img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.game-icon .fallback{
+  display:none;
+  width:100%;
+  height:100%;
+  align-items:center;
+  justify-content:center;
+  font-size:8px;
+  text-align:center;
+  padding:3px;
+  color:#fff;
+  background:#303052;
+}
+.game-icon.broken img{display:none}
+.game-icon.broken .fallback{display:flex}
+.game-info{flex:1;min-width:0}
+.game-name{
+  font-size:12px;
+  font-weight:900;
+  white-space:nowrap;
+}
+.hot{
+  background:#ff8300;
+  color:#fff;
+  font-size:8px;
+  border-radius:4px;
+  padding:2px 4px;
+  margin-left:3px;
+}
+.game-desc{
+  color:#9fb2e5;
+  font-size:9px;
+  margin-top:5px;
+}
+.price{
+  color:#5df47c;
+  font-size:20px;
+  font-weight:900;
+  white-space:nowrap;
+}
+.rating{
+  color:#ffda44;
+  font-size:9px;
+  text-align:right;
+}
+
+.steps{
+  background:#17162f;
+  border:1px solid #38294d;
+  border-radius:14px;
+  padding:8px;
+}
+.step{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:9px;
+  margin-bottom:7px;
+  background:#1e1e3d;
+  border:1px solid #30304f;
+  border-radius:10px;
+}
+.step:last-child{margin-bottom:0}
+.number{
+  width:30px;
+  height:30px;
+  border-radius:9px;
+  background:#39213a;
+  color:#ff565e;
+  display:grid;
+  place-items:center;
+  font-weight:900;
+  flex-shrink:0;
+}
+.step strong{display:block;font-size:11px}
+.step small{
+  display:block;
+  color:#a9b5e2;
+  font-size:9px;
+  margin-top:4px;
+  line-height:1.4;
+}
+.testimonial{
+  background:#181730;
+  border:1px solid #4c2c4b;
+  border-radius:13px;
+  padding:12px;
+  margin-top:14px;
+}
+.stars{
+  color:#ffcf35;
+  font-size:14px;
+  letter-spacing:1px;
+}
+.testimonial p{
+  font-size:10px;
+  line-height:1.5;
+  margin:7px 0;
+  color:#e6e5f5;
+}
+.testimonial strong{font-size:10px}
+
+@media(max-width:350px){
+  .page{padding-left:8px;padding-right:8px}
+  .hero{padding-left:10px;padding-right:10px}
+  .top{grid-template-columns:minmax(0,1fr) 100px}
+  .headline{font-size:20px}
+  .gift{transform:scale(.85);transform-origin:left center}
+  .benefit strong{font-size:10px}
+  .cta strong{font-size:12px}
+  .game-name{font-size:11px}
+  .price{font-size:18px}
+}
 </style>
 </head>
+
 <body>
 <main class="page">
+
 <section class="hero">
-<div class="badge">🎁 EMPFOHLEN</div>
-<div class="top">
-<h1 class="headline">Sichere dir deinen <span class="red">10 $</span> Willkommensbonus &amp; verdiene Geld mit Apps und Spielen</h1>
-<div class="gift" aria-hidden="true"><div class="spark one"></div><div class="spark two"></div><div class="spark three"></div><div class="boxbody"></div><div class="boxlid"></div><div class="ribbon"></div><div class="bow"></div><div class="bowcenter"></div><div class="giftlabel"><b>10 $</b><small>WILLKOMMENS<br>BONUS</small></div></div>
-</div>
-<p class="desc">Erledige 2 kurze Aufgaben, um deinen 10 $ Willkommensbonus freizuschalten. Erhalte Zugang zu bezahlten Spielen, App-Tests und Scroll-Aufgaben.</p>
-<div class="trust"><span class="check">✓</span> Bereits über <b>50 Mio. $</b> an Nutzer ausgezahlt</div>
-<div class="benefits">
-<div class="benefit"><span class="emoji">🎁</span><strong>10 $</strong><small>Willkommensbonus für neue Konten</small></div>
-<div class="benefit"><span class="emoji">⚡</span><strong>2 Aufgaben</strong><small>Zum Freischalten</small></div>
-<div class="benefit"><span class="emoji">📱</span><strong>iOS + Android</strong><small>Für beide Geräte</small></div>
-</div>
-<a class="cta affiliate-link" href="https://giftclick.org/?offer_id=5660&aff_id=171273" target="_blank" rel="noopener noreferrer"><strong>🎁 Jetzt 10 $ Bonus freischalten →</strong><small>Kostenlose Registrierung • iOS &amp; Android</small></a>
-<div class="note">Nur für neue Konten. Erledige 2 kurze Aufgaben, um den 10 $ Bonus zu erhalten.</div>
-<div class="payment"><b>Wie funktioniert die Auszahlung?</b> <em>Empfohlen:</em> PayPal-Auszahlungen ab 70 $ nach Abschluss qualifizierter Aufgaben, App-Tests und Spiele.</div>
+
+  <div class="badge">🎁 EarnCash UP</div>
+
+  <div class="top">
+    <h1 class="headline">
+      Sichere dir deinen
+      <span class="red">10 $</span>
+      Willkommensbonus &amp;
+      verdiene Geld mit Apps und Spielen
+    </h1>
+
+    <div class="gift" aria-hidden="true">
+      <div class="spark one"></div>
+      <div class="spark two"></div>
+      <div class="spark three"></div>
+      <div class="boxbody"></div>
+      <div class="boxlid"></div>
+      <div class="ribbon"></div>
+      <div class="bow"></div>
+      <div class="bowcenter"></div>
+      <div class="giftlabel">
+        <b>10 $</b>
+        <small>WILLKOMMENS<br>BONUS</small>
+      </div>
+    </div>
+  </div>
+
+  <p class="desc">
+    Erledige 2 kurze Aufgaben, um deinen
+    10 $ Willkommensbonus freizuschalten.
+    Erhalte Zugang zu bezahlten Spielen,
+    App-Tests und Scroll-Aufgaben.
+  </p>
+
+  <div class="trust">
+    <span class="check">✓</span>
+    Bereits über <b>50 Mio. $</b> an Nutzer ausgezahlt
+  </div>
+
+  <div class="benefits">
+    <div class="benefit">
+      <span class="emoji">🎁</span>
+      <strong>10 $</strong>
+      <small>Willkommensbonus für neue Konten</small>
+    </div>
+    <div class="benefit">
+      <span class="emoji">⚡</span>
+      <strong>2 Aufgaben</strong>
+      <small>Zum Freischalten</small>
+    </div>
+    <div class="benefit">
+      <span class="emoji">📱</span>
+      <strong>iOS + Android</strong>
+      <small>Für beide Geräte</small>
+    </div>
+  </div>
+
+  <a
+    class="cta affiliate-link"
+    href="https://giftclick.org/?offer_id=5660&aff_id=171273"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <strong>🎁 Jetzt 10 $ Bonus freischalten →</strong>
+    <small>Kostenlose Registrierung • iOS &amp; Android</small>
+  </a>
+
+  <div class="note">
+    Nur für neue Konten. Erledige 2 kurze Aufgaben,
+    um den 10 $ Bonus zu erhalten.
+  </div>
+
+  <div class="payment">
+    <b>Wie funktioniert die Auszahlung?</b>
+    <em>EarnCash UP:</em>
+    PayPal-Auszahlungen ab 70 $ nach Abschluss
+    qualifizierter Aufgaben, App-Tests und Spiele.
+  </div>
+
 </section>
-<div class="section-title">SPIELE, MIT DENEN DU GELD VERDIENEN KANNST</div>
-<div class="offer"><div class="game-icon"><img src="./block-blast.webp" alt="Block Blast" width="43" height="43" onerror="this.parentElement.classList.add('broken')"><span class="fallback">Block<br>Blast</span></div><div class="game-info"><div class="game-name">Block Blast <span class="hot">HOT</span></div><div class="game-desc">Teste das Spiel und erreiche Level 7</div></div><div><div class="price">€106</div><div class="rating">★ 5.0</div></div></div>
-<div class="section-title">IN 3 EINFACHEN SCHRITTEN STARTEN</div>
-<div class="steps">
-<div class="step"><div class="number">1</div><div><strong>Willkommensbonus freischalten</strong><small>Erstelle über diese Seite ein neues Empfohlen-Konto.</small></div></div>
-<div class="step"><div class="number">2</div><div><strong>2 kurze Aufgaben erledigen</strong><small>Schließe die ersten einfachen Aktionen ab, um deine Angebote freizuschalten.</small></div></div>
-<div class="step"><div class="number">3</div><div><strong>Spielen und Geld verdienen</strong><small>Starte mit Spielen, App-Tests und weiteren bezahlten Aufgaben.</small></div></div>
+
+<div class="section-title">
+  SPIELE, MIT DENEN DU GELD VERDIENEN KANNST
 </div>
-<div class="testimonial"><div class="stars">★★★★★</div><p>„Tolle App! Ich habe bereits 120 € verdient, nur durch Spiele, die ich sowieso gespielt habe. Die Auszahlung über PayPal funktioniert einwandfrei.“</p><strong>— Verifizierter Nutzer</strong></div>
+
+<div class="offer">
+  <div class="game-icon">
+    <img
+      src="./block-blast.webp"
+      alt="Block Blast"
+      width="43"
+      height="43"
+      onerror="this.parentElement.classList.add('broken')"
+    >
+    <span class="fallback">Block<br>Blast</span>
+  </div>
+
+  <div class="game-info">
+    <div class="game-name">
+      Block Blast <span class="hot">HOT</span>
+    </div>
+    <div class="game-desc">
+      Teste das Spiel und erreiche Level 7
+    </div>
+  </div>
+
+  <div>
+    <div class="price">€106</div>
+    <div class="rating">★ 5.0</div>
+  </div>
+</div>
+
+<div class="section-title">
+  IN 3 EINFACHEN SCHRITTEN STARTEN
+</div>
+
+<div class="steps">
+  <div class="step">
+    <div class="number">1</div>
+    <div>
+      <strong>Willkommensbonus freischalten</strong>
+      <small>Erstelle über diese Seite ein neues EarnCash UP-Konto.</small>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="number">2</div>
+    <div>
+      <strong>2 kurze Aufgaben erledigen</strong>
+      <small>Schließe die ersten einfachen Aktionen ab, um deine Angebote freizuschalten.</small>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="number">3</div>
+    <div>
+      <strong>Spielen und Geld verdienen</strong>
+      <small>Starte mit Spielen, App-Tests und weiteren bezahlten Aufgaben.</small>
+    </div>
+  </div>
+</div>
+
+<div class="testimonial">
+  <div class="stars">★★★★★</div>
+  <p>
+    „Tolle App! Ich habe bereits 120 € verdient,
+    nur durch Spiele, die ich sowieso gespielt habe.
+    Die Auszahlung über PayPal funktioniert einwandfrei.“
+  </p>
+  <strong>— Verifizierter Nutzer</strong>
+</div>
+
 </main>
+
 <script>
 (function(){
   const params = new URLSearchParams(window.location.search);
+
   document.querySelectorAll(".affiliate-link").forEach(function(link){
     const url = new URL(link.href);
+
     params.forEach(function(value,key){
       if(!url.searchParams.has(key)){
         url.searchParams.append(key,value);
       }
     });
+
     link.href = url.toString();
   });
 })();
 </script>
+
 </body>
 </html>
